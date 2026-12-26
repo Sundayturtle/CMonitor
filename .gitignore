@@ -1,0 +1,36 @@
+# Build directories
+cmake-build-*/
+build-*/
+out/
+
+# IDE metadata
+.idea/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+
+# Compiled binaries and archives
+*.exe
+*.dll
+*.lib
+*.a
+*.obj
+*.o
+*.pdb
+
+# Runtime / local state files
+*.log
+*.log.old
+*.tmp
+recovery.ini
+snapshot.bin
+config.ini
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local design/planning notes
+docs/superpowers/
